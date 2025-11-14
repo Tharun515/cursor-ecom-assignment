@@ -1,0 +1,31 @@
+product_id,name,category,price,stock,created_at
+1,Wireless Earbuds,Electronics,79.99,120,2023-02-15
+2,Smartwatch Lite,Electronics,129.99,80,2023-02-18
+3,Bluetooth Speaker,Electronics,59.99,150,2023-02-20
+4,4K Action Camera,Electronics,189.99,60,2023-02-22
+5,Laptop Sleeve,Home,24.99,200,2023-02-25
+6,Standing Desk,Home,249.99,40,2023-03-01
+7,Ceramic Mug Set,Home,34.99,180,2023-03-03
+8,Organic Face Cream,Beauty,29.99,140,2023-03-05
+9,Beard Grooming Kit,Beauty,39.99,90,2023-03-07
+10,Fitness Tracker,Sports,99.99,110,2023-03-10
+11,Yoga Mat Pro,Sports,45.00,160,2023-03-12
+12,Adjustable Dumbbells,Sports,159.99,70,2023-03-15
+13,Hardcover Journal,Books,19.99,200,2023-03-18
+14,Thriller Novel,Books,16.99,220,2023-03-20
+15,Kids Storybook,Books,14.99,210,2023-03-22
+16,STEM Toy Kit,Toys,49.99,130,2023-03-25
+17,Building Blocks,Toys,35.99,190,2023-03-27
+18,Plush Animal,Toys,22.50,170,2023-03-29
+19,Gaming Keyboard,Electronics,89.99,85,2023-04-01
+20,USB-C Hub,Electronics,44.99,150,2023-04-03
+21,Portable Charger,Electronics,39.50,160,2023-04-05
+22,Desk Lamp,Home,27.99,140,2023-04-08
+23,Throw Blanket,Home,59.50,130,2023-04-10
+24,Essential Oil Diffuser,Home,49.99,120,2023-04-12
+25,Travel Backpack,Sports,74.99,90,2023-04-15
+26,Running Shoes,Sports,119.99,75,2023-04-18
+27,Hair Dryer,Beauty,69.99,95,2023-04-20
+28,Nail Care Set,Beauty,32.99,150,2023-04-22
+29,Drone Mini,Electronics,149.99,65,2023-04-24
+30,Smart Home Hub,Electronics,139.99,70,2023-04-26

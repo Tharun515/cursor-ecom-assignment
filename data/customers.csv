@@ -1,0 +1,31 @@
+customer_id,first_name,last_name,email,phone,city,state,created_at
+1,Ava,Smith,ava.smith1@example.com,555-0101,New York,NY,2023-01-05
+2,Liam,Johnson,liam.johnson2@example.com,555-0102,Los Angeles,CA,2023-01-12
+3,Emma,Williams,emma.williams3@example.com,555-0103,Chicago,IL,2023-01-18
+4,Noah,Brown,noah.brown4@example.com,555-0104,Houston,TX,2023-01-22
+5,Olivia,Jones,olivia.jones5@example.com,555-0105,Phoenix,AZ,2023-01-28
+6,Ethan,Garcia,ethan.garcia6@example.com,555-0106,Philadelphia,PA,2023-02-02
+7,Sophia,Miller,sophia.miller7@example.com,555-0107,San Antonio,TX,2023-02-06
+8,Mason,Davis,mason.davis8@example.com,555-0108,San Diego,CA,2023-02-10
+9,Isabella,Rodriguez,isabella.rodriguez9@example.com,555-0109,Dallas,TX,2023-02-14
+10,Logan,Martinez,logan.martinez10@example.com,555-0110,San Jose,CA,2023-02-19
+11,Mia,Hernandez,mia.hernandez11@example.com,555-0111,Austin,TX,2023-02-23
+12,Lucas,Lopez,lucas.lopez12@example.com,555-0112,Jacksonville,FL,2023-02-28
+13,Charlotte,Gonzalez,charlotte.gonzalez13@example.com,555-0113,Fort Worth,TX,2023-03-04
+14,Elijah,Wilson,elijah.wilson14@example.com,555-0114,Columbus,OH,2023-03-07
+15,Amelia,Anderson,amelia.anderson15@example.com,555-0115,Charlotte,NC,2023-03-12
+16,James,Thomas,james.thomas16@example.com,555-0116,San Francisco,CA,2023-03-16
+17,Harper,Taylor,harper.taylor17@example.com,555-0117,Indianapolis,IN,2023-03-20
+18,Benjamin,Moore,benjamin.moore18@example.com,555-0118,Seattle,WA,2023-03-25
+19,Evelyn,Jackson,evelyn.jackson19@example.com,555-0119,Denver,CO,2023-03-29
+20,Henry,Martin,henry.martin20@example.com,555-0120,Washington,DC,2023-04-02
+21,Abigail,Lee,abigail.lee21@example.com,555-0121,Boston,MA,2023-04-05
+22,Alexander,Perez,alexander.perez22@example.com,555-0122,Nashville,TN,2023-04-09
+23,Emily,Thompson,emily.thompson23@example.com,555-0123,El Paso,TX,2023-04-13
+24,Sebastian,White,sebastian.white24@example.com,555-0124,Detroit,MI,2023-04-18
+25,Ella,Harris,ella.harris25@example.com,555-0125,Portland,OR,2023-04-22
+26,Jack,Sanchez,jack.sanchez26@example.com,555-0126,Memphis,TN,2023-04-26
+27,Avery,Clark,avery.clark27@example.com,555-0127,Oklahoma City,OK,2023-04-30
+28,Owen,Ramirez,owen.ramirez28@example.com,555-0128,Las Vegas,NV,2023-05-03
+29,Scarlett,Lewis,scarlett.lewis29@example.com,555-0129,Louisville,KY,2023-05-07
+30,Daniel,Robinson,daniel.robinson30@example.com,555-0130,Baltimore,MD,2023-05-11
